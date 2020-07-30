@@ -12,8 +12,7 @@ Team Number - 02
 ## Contents
 * Goals and Objectives
 * Motivation
-* Design/Implementation
-* Code Spinets 
+* Design/Implementation 
 * Output Screenshots
 * Conclusion
 * References
@@ -71,29 +70,31 @@ These days its very important to predict the weather and do our works. So, we th
 
 ## Output Screenshots:
 
-* Home Page screen.
+* Sign in screen.
 
-[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o1.png]]
+[[https://github.com/poojareddy18/WeatherApp/blob/master/Documentation/1.JPG]]
+[[https://github.com/poojareddy18/WeatherApp/blob/master/Documentation/2.JPG]]
 
-* Current weather output.
+* Registration Screen.
 
-[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o2.png]]
+[[https://github.com/poojareddy18/WeatherApp/blob/master/Documentation/7.JPG]]
 
-* Today's Weather forecast output. 
+[[https://github.com/poojareddy18/WeatherApp/blob/master/Documentation/8.JPG]]
 
-[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o3.png]]
+* Home Screen. 
 
-* Next Three days Weather forecast output.
+[[https://github.com/poojareddy18/WeatherApp/blob/master/Documentation/3.JPG]]
 
-[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o4.png]]
+* Current Weather Screen.
 
-* Yesterday's Weather forecast output. 
+[[https://github.com/poojareddy18/WeatherApp/blob/master/Documentation/4.JPG]]
 
-[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o5.png]]
+[[https://github.com/poojareddy18/WeatherApp/blob/master/Documentation/5.JPG]]
 
-* Search History Output.
+* Find your location Screen. 
 
-[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o6.png]]
+[[https://github.com/poojareddy18/WeatherApp/blob/master/Documentation/6.JPG]]
+
 
 ## Conclusion:
 We conclude that, we can further develop this weather forecast application to know the weather of the current location even without entering any data or get the weather forecast of a complete week, so that we can plan anything important. 
